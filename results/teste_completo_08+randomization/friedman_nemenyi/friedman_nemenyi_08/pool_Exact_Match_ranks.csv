@@ -1,0 +1,16 @@
+Strategy,Mean Rank
+CHS+UNC-PL (σ=0.25),5.25
+QBC,5.3125
+CHS-PL (σ=0.1),5.8125
+Uncertainty,5.875
+Random,6.625
+CHS+QBC-PL (σ=0.1),7.5
+CHS+QBC-H (σ=0.1),7.5625
+CHS-C (σ=0.5),8.875
+CHS-X (σ=0.5),9.0625
+CHS+UNC-C (σ=0.5),9.125
+CHS+QBC-C (σ=0.5),9.5
+CHS+UNC-X (σ=0.1),9.5
+CHS+QBC-X (σ=0.5),9.6875
+CHS-H (σ=0.1),9.8125
+CHS+UNC-H (σ=0.1),10.5
