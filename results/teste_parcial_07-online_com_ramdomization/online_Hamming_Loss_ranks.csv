@@ -1,0 +1,9 @@
+Strategy,Mean Rank
+Uncertainty,2.8125
+QBC,4.1875
+Random,4.375
+CHS-H,4.625
+CHS+UNC-PL,4.875
+CHS+QBC-PL,4.9375
+CHS-PL,4.9375
+CHS-X,5.25
